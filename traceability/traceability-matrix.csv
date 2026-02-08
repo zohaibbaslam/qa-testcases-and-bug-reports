@@ -1,0 +1,8 @@
+Req_ID,Requirement,Test_Cases,Coverage_Status,Notes
+REQ_AUTH_001,User can login with valid credentials,"TC_AUTH_001",Covered,
+REQ_AUTH_002,User cannot login with invalid credentials,"TC_AUTH_002,TC_AUTH_003",Covered,
+REQ_AUTH_003,User can logout and session ends,"TC_AUTH_005",Covered,
+REQ_PROFILE_001,User can view profile,"TC_PROFILE_001",Covered,
+REQ_PROFILE_002,User can update profile,"TC_PROFILE_002,TC_PROFILE_003",Covered,
+REQ_SEARCH_001,User can search and see results,"TC_SEARCH_001,TC_SEARCH_002",Covered,
+REQ_SEC_001,Unauthorized access to protected pages is blocked,"TC_NAV_001",Covered,

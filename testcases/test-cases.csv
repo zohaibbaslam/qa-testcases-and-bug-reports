@@ -1,0 +1,12 @@
+TC_ID,Module,Title,Preconditions,Steps,Test_Data,Expected_Result,Priority,Type
+TC_AUTH_001,Auth,Login with valid credentials,User exists and is active,"1) Open login page 2) Enter valid email 3) Enter valid password 4) Click Login","email=user@test.com; password=Pass123!","User is logged in and redirected to dashboard/home",P1,Positive
+TC_AUTH_002,Auth,Login with invalid password,User exists,"1) Open login page 2) Enter valid email 3) Enter invalid password 4) Click Login","email=user@test.com; password=WrongPass","Error message shown; user not logged in",P1,Negative
+TC_AUTH_003,Auth,Login with empty fields,None,"1) Open login page 2) Leave email empty 3) Leave password empty 4) Click Login","N/A","Required field validation messages shown",P1,Negative
+TC_AUTH_004,Auth,Password masked on input,None,"1) Open login page 2) Type password","password=Pass123!","Password characters are masked",P2,UI
+TC_AUTH_005,Auth,Logout ends session,User is logged in,"1) Click Logout","N/A","User is logged out and returned to login page; protected pages require login",P1,Positive
+TC_PROFILE_001,Profile,View profile,User is logged in,"1) Go to Profile page","N/A","Profile page loads with correct user info",P2,Positive
+TC_PROFILE_002,Profile,Update profile with valid data,User is logged in,"1) Go to Profile 2) Edit name 3) Save","name=Zohaib Aslam","Success message; updated value persists after refresh",P2,Positive
+TC_PROFILE_003,Profile,Profile name required,User is logged in,"1) Go to Profile 2) Clear name 3) Save","name=","Validation shown; save blocked",P1,Negative
+TC_SEARCH_001,Search,Search returns relevant results,User is logged in,"1) Enter keyword 2) Submit search","keyword=laptop","Results list shown; items match keyword",P2,Positive
+TC_SEARCH_002,Search,Search empty state,User is logged in,"1) Search a random string unlikely to exist","keyword=zzzz_nonexistent_987","No results message shown; no crash",P2,Negative
+TC_NAV_001,Navigation,Unauthorized access blocked,User is logged out,"1) Directly open /profile URL","N/A","Redirected to login or access denied",P1,Security
